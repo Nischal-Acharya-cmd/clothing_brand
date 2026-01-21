@@ -1,0 +1,174 @@
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;600;700&family=Inter:wght@300;400;500;600&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Luxury Fashion Design System - Classic Luxury Aesthetic */
+
+@layer base {
+  :root {
+    --background: 30 20% 98%;
+    --foreground: 0 0% 0%;
+
+    --card: 30 15% 97%;
+    --card-foreground: 0 0% 0%;
+
+    --popover: 30 20% 98%;
+    --popover-foreground: 0 0% 0%;
+
+    --primary: 0 0% 0%;
+    --primary-foreground: 0 0% 100%;
+
+    --secondary: 30 15% 96%;
+    --secondary-foreground: 0 0% 0%;
+
+    --muted: 30 10% 94%;
+    --muted-foreground: 0 0% 45%;
+
+    --accent: 43 35% 60%;
+    --accent-foreground: 0 0% 0%;
+
+    --destructive: 0 84.2% 60.2%;
+    --destructive-foreground: 210 40% 98%;
+
+    --border: 30 15% 88%;
+    --input: 30 15% 88%;
+    --ring: 0 0% 0%;
+
+    --radius: 0rem;
+
+    /* Custom luxury tokens */
+    --gold: 43 35% 60%;
+    --gold-foreground: 0 0% 0%;
+    --cream: 30 20% 96%;
+    --warm-gray: 30 5% 55%;
+    --off-white: 30 20% 98%;
+
+    --sidebar-background: 0 0% 98%;
+    --sidebar-foreground: 240 5.3% 26.1%;
+    --sidebar-primary: 240 5.9% 10%;
+    --sidebar-primary-foreground: 0 0% 98%;
+    --sidebar-accent: 240 4.8% 95.9%;
+    --sidebar-accent-foreground: 240 5.9% 10%;
+    --sidebar-border: 220 13% 91%;
+    --sidebar-ring: 217.2 91.2% 59.8%;
+  }
+
+  .dark {
+    --background: 0 0% 5%;
+    --foreground: 30 20% 98%;
+
+    --card: 0 0% 8%;
+    --card-foreground: 30 20% 98%;
+
+    --popover: 0 0% 5%;
+    --popover-foreground: 30 20% 98%;
+
+    --primary: 30 20% 98%;
+    --primary-foreground: 0 0% 0%;
+
+    --secondary: 0 0% 12%;
+    --secondary-foreground: 30 20% 98%;
+
+    --muted: 0 0% 15%;
+    --muted-foreground: 30 10% 65%;
+
+    --accent: 43 35% 55%;
+    --accent-foreground: 0 0% 0%;
+
+    --destructive: 0 62.8% 30.6%;
+    --destructive-foreground: 210 40% 98%;
+
+    --border: 0 0% 18%;
+    --input: 0 0% 18%;
+    --ring: 30 20% 98%;
+
+    --gold: 43 35% 55%;
+    --cream: 0 0% 12%;
+    --warm-gray: 30 5% 50%;
+    --off-white: 0 0% 8%;
+
+    --sidebar-background: 240 5.9% 10%;
+    --sidebar-foreground: 240 4.8% 95.9%;
+    --sidebar-primary: 224.3 76.3% 48%;
+    --sidebar-primary-foreground: 0 0% 100%;
+    --sidebar-accent: 240 3.7% 15.9%;
+    --sidebar-accent-foreground: 240 4.8% 95.9%;
+    --sidebar-border: 240 3.7% 15.9%;
+    --sidebar-ring: 217.2 91.2% 59.8%;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+
+  body {
+    @apply bg-background text-foreground antialiased;
+    font-family: 'Inter', sans-serif;
+  }
+
+  h1, h2, h3, h4, h5, h6 {
+    font-family: 'Playfair Display', serif;
+  }
+}
+
+@layer components {
+  .luxury-heading {
+    @apply font-serif tracking-tight;
+    font-family: 'Playfair Display', serif;
+  }
+
+  .luxury-text {
+    @apply font-light tracking-wide;
+    font-family: 'Inter', sans-serif;
+  }
+
+  .luxury-button {
+    @apply border border-primary bg-transparent text-primary px-8 py-3 text-sm tracking-[0.2em] uppercase transition-all duration-300;
+  }
+
+  .luxury-button:hover {
+    @apply bg-primary text-primary-foreground;
+  }
+
+  .luxury-button-filled {
+    @apply bg-primary text-primary-foreground px-8 py-3 text-sm tracking-[0.2em] uppercase transition-all duration-300;
+  }
+
+  .luxury-button-filled:hover {
+    @apply opacity-80;
+  }
+
+  .luxury-link {
+    @apply relative inline-block text-sm tracking-[0.15em] uppercase;
+  }
+
+  .luxury-link::after {
+    @apply absolute bottom-0 left-0 h-px w-0 bg-current transition-all duration-300 content-[''];
+  }
+
+  .luxury-link:hover::after {
+    @apply w-full;
+  }
+
+  .image-zoom {
+    @apply overflow-hidden;
+  }
+
+  .image-zoom img {
+    @apply transition-transform duration-700 ease-out;
+  }
+
+  .image-zoom:hover img {
+    @apply scale-105;
+  }
+}
+
+@layer utilities {
+  .text-balance {
+    text-wrap: balance;
+  }
+}
